@@ -1,0 +1,30 @@
+aid: formitra-com
+name: Formitra
+description: 'Formitra is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/formitra-com/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-29'
+modified: '2026-12-29'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://formitra.com/
+- type: Documentation
+  url: https://formitra.com/docs
+x-submission-notes: OWNER SUBMISSION. European power demand and residual-load forecasts (GB, FR, DE, IE,
+  BE). https://formitra.com/apis.json, /openapi.json, /llms.txt, /track-record.csv, /methodology; https://status.formitra.com;
+  https://github.com/TrelisResearch/formitra-examples (MIT). Keys fmt_ in Account; free 14-day settled-history
+  evaluation.
+x-submission-probe: 'probed 2026-12-29: docs 200; OpenAPI 3.1.0, 38 paths; invented path 404'

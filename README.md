@@ -64,5 +64,136 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Formitra is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://formitra.com/
+Formitra provides pre‑cutoff half‑hourly electricity demand and residual‑load forecasts for eight European markets (GB, FR, DE, IE, BE, etc.). The forecasts are scored against transmission system operator benchmarks and are available via a read‑only JSON and CSV API, as well as a web console. Users can evaluate a free 14‑day settled‑history period or partner for live data access.
+
+**Areas:** Electricity Demand Forecasting · Grid Forecasts · API · Power Grid · European Markets
+
+## Formitra on APIs.io
+
+Everything profiled for Formitra is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/formitra-com/](https://apis.io/providers/formitra-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (6)
+
+- [Formitra Be API](https://apis.io/apis/formitra-com/formitra-com-be-api/) — The Be API from Formitra, for be.
+- [Formitra De API](https://apis.io/apis/formitra-com/formitra-com-de-api/) — The De API from Formitra, for de.
+- [Formitra Desk Intelligence API](https://apis.io/apis/formitra-com/formitra-com-desk-intelligence-api/) — The desk-intelligence API from Formitra, for desk-intelligence.
+- [Formitra Fr API](https://apis.io/apis/formitra-com/formitra-com-fr-api/) — The Fr API from Formitra, for fr.
+- [Formitra Gb API](https://apis.io/apis/formitra-com/formitra-com-gb-api/) — The Gb API from Formitra, for gb.
+- [Formitra Ie API](https://apis.io/apis/formitra-com/formitra-com-ie-api/) — The Ie API from Formitra, for ie.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Formitra Agentic Access](https://apis.io/agentic-access/formitra-com/formitra-com-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [DeskScenariosResponse](https://apis.io/schemas/formitra-com/formitra-com-desk-scenarios-response/)
+- [DeskTsoAlertsResponse](https://apis.io/schemas/formitra-com/formitra-com-desk-tso-alerts-response/)
+- [MarketProductForecast](https://apis.io/schemas/formitra-com/formitra-com-market-product-forecast/)
+- [ProductForecast](https://apis.io/schemas/formitra-com/formitra-com-product-forecast/)
+- [VersionAwareForecast](https://apis.io/schemas/formitra-com/formitra-com-version-aware-forecast/)
+- [VersionAwareMarketForecast](https://apis.io/schemas/formitra-com/formitra-com-version-aware-market-forecast/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Formitra Com Context](https://apis.io/jsonld/formitra-com/formitra-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Formitra API Rules](https://apis.io/rules/formitra-com/formitra-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Formitra Authentication](https://apis.io/security/formitra-com/formitra-com-authentication/)
+- [Formitra Domain Security](https://apis.io/security/formitra-com/formitra-com-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://formitra.com/)
+- [Documentation](https://formitra.com/docs)
+- [Terms of service](https://formitra.com/terms)
+- [Status](https://status.formitra.com)
+
+## API Evangelist rating
+
+**Kin Score 43.1** — developing · rubric 0.43.0 · scored 2026-12-29
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 65.5 |
+| Contract governance | 79.1 |
+| Operational transparency | 14.3 |
+| Developer ergonomics | 20.9 |
+| Access clarity | 19.1 |
+
+**Agent readiness 33.9** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 13.6** — Energy & Utilities
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/formitra-com/](https://apis.io/providers/formitra-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Formitra: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/formitra-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
